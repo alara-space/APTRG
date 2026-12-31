@@ -1,0 +1,22 @@
+
+========== TRANSAKSI ==========
+Status Member : Member
+Buku Tulis x5 = Rp75,000
+Tas x7 = Rp840,000
+Botol Minum x3 = Rp135,000
+Total Belanja : Rp1,050,000
+Diskon        : Rp210,000
+Total Bayar   : Rp840,000
+Uang Tunai    : Rp850,000
+Kembalian     : Rp10,000
+
+========== TRANSAKSI ==========
+Status Member : Member
+Buku Tulis x5 = Rp75,000
+Tas x7 = Rp840,000
+Penggaris x2 = Rp16,000
+Total Belanja : Rp931,000
+Diskon        : Rp186,200
+Total Bayar   : Rp744,800
+Uang Tunai    : Rp800,000
+Kembalian     : Rp55,200
